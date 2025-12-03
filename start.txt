@@ -1,0 +1,5 @@
+sudo python3 pir_mobilenet_monitor.py \
+  --pir-pin 27 --led-pin 17 --device 0 \
+  --prototxt /path/MobileNetSSD_deploy.prototxt \
+  --weights /path/MobileNetSSD_deploy.caffemodel \
+  --confidence 0.5 --movement-threshold 600
